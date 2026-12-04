@@ -1,5 +1,9 @@
 # 아직도 가야 할 길 (The Road Less Traveled) - 한국어 번역
 
+[![Publish](https://github.com/partrita/road-less-traveled/actions/workflows/publish.yml/badge.svg)](https://github.com/partrita/road-less-traveled/actions/workflows/publish.yml)
+[![License](https://img.shields.io/github/license/partrita/road-less-traveled.svg)](https://github.com/partrita/road-less-traveled/blob/main/LICENSE)
+[![Live demo](https://img.shields.io/badge/live%20demo-visit-2ea44f)](https://partrita.github.io/road-less-traveled/)
+
 이 저장소는 M. 스콧 펙(M. Scott Peck, M.D.) 박사의 고전 지성서이자 심리학 저서인 "The Road Less Traveled"(아직도 가야 할 길)를 한국어로 번역하고 Quarto를 사용하여 웹북 형태로 구축한 프로젝트입니다.
 
 ## 📖 도서 정보
